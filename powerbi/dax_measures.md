@@ -1,5 +1,4 @@
-# DAX formulas for the Power BI dashboard
-
+## DAX Calculations
 ## Calculated columns (table: scored_banks)
 ```
 Grade No = VALUE(MID(scored_banks[Grade], 7, 1))
@@ -23,7 +22,7 @@ CALCULATE(
 )
 ```
 
-## What they do
+## Calculation Methodology
 - `MID(text, 7, 1)` takes the 7th character of "Grade 1 - Very Low Risk", which is the grade number.
 - `CALCULATE` counts rows after applying a filter, here only Grade 4 banks.
 - Measures react to slicers, so the cards change when the viewer picks a country.
