@@ -1,6 +1,6 @@
 # FI Credit Risk Dashboard
 
-An interactive dashboard that visualises an internal credit-risk scorecard of 15 large banks (India, Europe, UK, US). It is built in two versions: **Power BI** and **Python (matplotlib)**.
+\- DAX measures and calculated columns are listed in `powerbi/dax_measures.md`; step-by-step build notes are in `powerbi/BUILD_GUIDE.md`
 
 > **Illustrative learning project. Grades are an internal, relative scorecard, not official credit ratings.**
 
