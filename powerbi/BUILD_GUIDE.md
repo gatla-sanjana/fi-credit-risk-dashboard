@@ -1,7 +1,5 @@
 # Build the Power BI version
 
-Power BI Desktop is free for Windows: search "Power BI Desktop" in the Microsoft Store, install it and sign in (a work or school account may be requested; a personal Microsoft account often works for Desktop).
-
 Data file: `data/scored_banks.csv` from this repository.
 
 ## 1. Load the data
@@ -38,7 +36,6 @@ Add a title text box: **FI Credit Risk Dashboard - Internal Scorecard**, and a f
 1. **File -> Save as** `fi_credit_risk_dashboard.pbix`.
 2. Take a screenshot of the finished page and save it as `powerbi/powerbi_dashboard.png`.
 3. On GitHub open the `powerbi` folder -> **Add file -> Upload files**, and upload the `.pbix` and the screenshot.
-4. In the main `README.md`, add under the Python picture: `![Power BI dashboard](powerbi/powerbi_dashboard.png)`.
 
 Only describe the project as having a Power BI dashboard after step 5 is done.
 
